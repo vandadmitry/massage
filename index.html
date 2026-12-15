@@ -242,7 +242,7 @@ footer{background:#141f1a;color:#8fa096;padding:28px 0;font-size:14px;text-align
         <div><b>Instagram</b>@lahidnyi.dotyk</div>
       </div>
     </div>
-    <form id="f" class="rev" novalidate>
+    <form id="lead" class="rev" novalidate>
       <div id="fields" style="display:grid;gap:16px">
         <h3>Запис на масаж</h3>
         <label>Ваше імʼя<input id="nm" name="name" type="text" autocomplete="name" placeholder="Наприклад, Олена"></label><div class="err">Вкажіть імʼя (мінімум 2 літери)</div>
@@ -290,7 +290,7 @@ const digits=v=>{let d=v.replace(/\D/g,'');if(d.startsWith('380'))d=d.slice(3);i
 ph.addEventListener('input',()=>{const d=digits(ph.value);let s=d?'+380 ('+d.slice(0,2):'';if(d.length>=2)s+=')';if(d.length>2)s+=' '+d.slice(2,5);if(d.length>5)s+=' '+d.slice(5,7);if(d.length>7)s+=' '+d.slice(7,9);ph.value=s});
 // Валідація та відправка
 const WEBHOOK='https://hook.eu1.make.com/6sx22rs7ychjyqnlpum32pxg1amo9kgg';
-const f=document.getElementById('f'),nm=document.getElementById('nm');
+const f=document.getElementById('lead'),nm=document.getElementById('nm');
 const showOk=()=>{document.getElementById('fields').style.display='none';document.getElementById('ok').style.display='block'};
 const mark=(el,bad)=>{el.classList.toggle('bad',bad);return !bad};
 [nm,ph].forEach(el=>el.addEventListener('input',()=>el.classList.remove('bad')));
